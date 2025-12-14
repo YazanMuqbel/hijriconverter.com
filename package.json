@@ -13,7 +13,7 @@
     "@vercel/analytics": "^1.5.0",
     "date-fns": "^4.1.0",
     "hijri-js": "^1.0.25",
-    "next": "^15.2.2",
+    "next": "15.2.8",
     "react": "^18",
     "react-datepicker": "^8.1.0",
     "react-dom": "^18",
